@@ -1,2 +1,3 @@
 Welcome to class.
-This is dev
+This is dev.
+This is now dev.
